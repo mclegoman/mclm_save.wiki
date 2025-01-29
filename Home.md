@@ -1,5 +1,5 @@
 ![](https://raw.githubusercontent.com/mclegoman/mclm_save/refs/heads/readme/assets/logo.png)  
-Currently, these are only available in the infdev versions of Save.  
+**Currently, these are only available in the infdev versions of Save.**  
 
 # Entrypoint   
 The `save_init` entrypoint executes the `init(ModContainer mod);` function in your SaveModInit implemented class, when specified in your quilt.json entrypoints.  
