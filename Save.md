@@ -1,4 +1,3 @@
-![](https://raw.githubusercontent.com/mclegoman/mclm_save/refs/heads/readme/assets/logo.png)  
 **Currently, these are only available in the infdev versions of Save.**  
 
 # Entrypoint   
